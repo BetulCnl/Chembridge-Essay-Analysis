@@ -1,0 +1,86 @@
+{
+  "arxiv": {
+    "source": "arxiv",
+    "ok": true,
+    "fetched": 320,
+    "normalized": 320,
+    "notModified": false,
+    "requests": 2,
+    "durationMs": 3529,
+    "window": {
+      "from": "2026-11-30",
+      "to": "2026-12-04"
+    },
+    "finishedAt": "2026-12-04T05:24:53.019Z"
+  },
+  "chemrxiv": {
+    "source": "chemrxiv",
+    "ok": true,
+    "fetched": 246,
+    "normalized": 246,
+    "notModified": false,
+    "requests": 1,
+    "durationMs": 2223,
+    "window": {
+      "from": "2026-11-30",
+      "to": "2026-12-04"
+    },
+    "finishedAt": "2026-12-04T05:24:55.242Z"
+  },
+  "biorxiv": {
+    "source": "biorxiv",
+    "ok": true,
+    "fetched": 140,
+    "normalized": 107,
+    "notModified": false,
+    "requests": 6,
+    "durationMs": 5766,
+    "window": {
+      "from": "2026-11-30",
+      "to": "2026-12-04"
+    },
+    "finishedAt": "2026-12-04T05:25:01.008Z"
+  },
+  "europepmc": {
+    "source": "europepmc",
+    "ok": true,
+    "fetched": 158,
+    "normalized": 158,
+    "notModified": false,
+    "requests": 1,
+    "durationMs": 10893,
+    "window": {
+      "from": "2026-11-30",
+      "to": "2026-12-04"
+    },
+    "finishedAt": "2026-12-04T05:25:11.901Z"
+  },
+  "crossref-journals": {
+    "source": "crossref-journals",
+    "ok": true,
+    "fetched": 185,
+    "normalized": 180,
+    "notModified": false,
+    "requests": 12,
+    "durationMs": 13892,
+    "window": {
+      "from": "2026-11-30",
+      "to": "2026-12-04"
+    },
+    "finishedAt": "2026-12-04T05:25:25.793Z"
+  },
+  "rss": {
+    "source": "rss",
+    "ok": true,
+    "fetched": 474,
+    "normalized": 61,
+    "notModified": false,
+    "requests": 7,
+    "durationMs": 11309,
+    "window": {
+      "from": "2026-11-30",
+      "to": "2026-12-04"
+    },
+    "finishedAt": "2026-12-04T05:25:37.102Z"
+  }
+}

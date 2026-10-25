@@ -1,0 +1,23 @@
+{
+  "openalex": {
+    "lookups": 63,
+    "hits": 9
+  },
+  "semanticscholar": {
+    "lookups": 62,
+    "hits": 0,
+    "skipped": "HTTP 429 from https://api.semanticscholar.org/graph/v1/paper/batch?fields=url,tldr,citationCount: {\"message\": \"Too Many Requests. Please wait and try again or a"
+  },
+  "pubchem": {
+    "lookups": 4,
+    "hits": 2
+  },
+  "github": {
+    "lookups": 60,
+    "hits": 60
+  },
+  "hn": {
+    "lookups": 120,
+    "hits": 44
+  }
+}

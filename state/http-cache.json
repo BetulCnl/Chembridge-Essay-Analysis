@@ -1,0 +1,27 @@
+{
+  "https://www.nature.com/nchem.rss": {
+    "etag": "\"7c3971783136463ba9ea33a341481977\"",
+    "savedAt": "2026-12-01T22:56:28.939Z"
+  },
+  "https://www.nature.com/nmat.rss": {
+    "etag": "\"5ba59bbe4ca78b5be469e9d465884efa\"",
+    "savedAt": "2026-12-04T05:25:28.801Z"
+  },
+  "https://www.nature.com/natcomputsci.rss": {
+    "etag": "\"0dd200f4b183852557f0672ad91dc230\"",
+    "savedAt": "2026-11-24T15:02:59.150Z"
+  },
+  "https://www.nature.com/npjcompumats.rss": {
+    "etag": "\"7d98f05b3fc129dd7dbbc7263924cff0\"",
+    "savedAt": "2026-12-03T04:05:29.581Z"
+  },
+  "https://cen.acs.org/feeds/rss/latestnews.xml": {
+    "etag": "\"0x8DF51C374291403\"",
+    "lastModified": "Fri, 04 Dec 2026 05:00:01 GMT",
+    "savedAt": "2026-12-04T05:25:33.789Z"
+  },
+  "https://www.sciencedaily.com/rss/matter_energy/chemistry.xml": {
+    "lastModified": "Thu, 03 Dec 2026 10:56:55 GMT",
+    "savedAt": "2026-12-04T05:25:37.094Z"
+  }
+}
