@@ -1,0 +1,470 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>ChemBridge — Chemistry × Computer Science</title>
+    <link>https://betulcnl.github.io/chembridge-essay-analysis</link>
+    <description>Recent chemistry developments that are ripe for computer-science approaches, scored and mapped daily.</description>
+    <language>en</language>
+    <lastBuildDate>Fri, 11 Dec 2026 21:08:32 GMT</lastBuildDate>
+    <atom:link href="https://betulcnl.github.io/chembridge-essay-analysis/data/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Chemical Knowledge Distilled from Language Models Improves Environmental Biodegradability Prediction of Small Molecules</title>
+      <link>https://betulcnl.github.io/chembridge-essay-analysis/#/item/trh9ltxw9p38</link>
+      <guid isPermaLink="false">chembridge:trh9ltxw9p38</guid>
+      <pubDate>Tue, 08 Dec 2026 12:00:00 GMT</pubDate>
+      <category>Green &amp; Sustainable Chemistry</category>
+      <category>Graph Neural Networks</category>
+      <category>LLMs &amp; Agents</category>
+      <category>Transformers &amp; Foundation Models</category>
+      <description>&lt;p&gt;&lt;strong&gt;Suitability 83/100&lt;/strong&gt; · Green × GNN, Green × LLM/Agent, Green × Transformer&lt;/p&gt;&lt;p&gt;Pharmaceuticals that persist in the environment can harm aquatic and terrestrial life and promote antimicrobial resistance. Designing them to degrade in the environment requires an estimate of biodegradability before synthesis. However, existing in silico tools are not accurate enough. Here, we show…&lt;/p&gt;&lt;p&gt;Source: &lt;a href=&quot;https://arxiv.org/abs/2612.13310&quot;&gt;arXiv&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>AI Scientists&apos; Last Exam: Nature as the Last Verifier Towards Closed-Loop Discovery</title>
+      <link>https://betulcnl.github.io/chembridge-essay-analysis/#/item/109vtndpnx2bc</link>
+      <guid isPermaLink="false">chembridge:109vtndpnx2bc</guid>
+      <pubDate>Sun, 06 Dec 2026 12:00:00 GMT</pubDate>
+      <category>Analytical Chemistry &amp; Spectroscopy</category>
+      <category>Active Learning &amp; Uncertainty</category>
+      <category>Machine Learning (general)</category>
+      <category>Robotics &amp; Self-Driving Labs</category>
+      <description>&lt;p&gt;&lt;strong&gt;Suitability 80/100&lt;/strong&gt; · Analytical × Active learn., Analytical × ML, Analytical × Robotics/SDL&lt;/p&gt;&lt;p&gt;Artificial intelligence (AI) now excels on dry-lab benchmarks, raising expectations that AI scientists can design and run real experiments. Yet such benchmarks provide cheap, deterministic, resettable feedback, whereas physical discovery proceeds through irreversible closed loops constrained by fini…&lt;/p&gt;&lt;p&gt;Source: &lt;a href=&quot;https://arxiv.org/abs/2612.09490&quot;&gt;arXiv&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Aligning Denoising Generative Models with Reinforcement Learning for Structure-based Drug Design</title>
+      <link>https://betulcnl.github.io/chembridge-essay-analysis/#/item/30e21abe6y16z</link>
+      <guid isPermaLink="false">chembridge:30e21abe6y16z</guid>
+      <pubDate>Wed, 09 Dec 2026 12:00:00 GMT</pubDate>
+      <category>Drug Discovery &amp; Medicinal Chemistry</category>
+      <category>Generative Models &amp; Inverse Design</category>
+      <category>Reinforcement Learning</category>
+      <description>&lt;p&gt;&lt;strong&gt;Suitability 78/100&lt;/strong&gt; · Drug disc. × Generative, Drug disc. × RL&lt;/p&gt;&lt;p&gt;Denoising generative models have been proven effective in structure-based drug design (SBDD), yet aligning them with molecular properties via gradient guidance or direct preference optimization often suffers from biased value estimation, inefficient data utilization, and off-policy issues. In this p…&lt;/p&gt;&lt;p&gt;Source: &lt;a href=&quot;https://arxiv.org/abs/2612.15018&quot;&gt;arXiv&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Ultra-high-capacity and Stable Cathodes for Sodium-ion Batteries Discovered by Lifecycle-aware Active Learning</title>
+      <link>https://betulcnl.github.io/chembridge-essay-analysis/#/item/ciodgjyk1ce1</link>
+      <guid isPermaLink="false">chembridge:ciodgjyk1ce1</guid>
+      <pubDate>Tue, 08 Dec 2026 12:00:00 GMT</pubDate>
+      <category>Batteries &amp; Energy Materials</category>
+      <category>Crystalline &amp; Solid-State Materials</category>
+      <category>Computational &amp; Quantum Chemistry</category>
+      <category>Active Learning &amp; Uncertainty</category>
+      <category>Bayesian Optimization</category>
+      <category>Machine Learning (general)</category>
+      <description>&lt;p&gt;&lt;strong&gt;Suitability 75/100&lt;/strong&gt; · Energy × Active learn., Energy × Bayes. opt., Solid state × Active learn., Energy × ML&lt;/p&gt;&lt;p&gt;Sodium-ion batteries are widely regarded as one of the most promising next-generation energy-storage technologies, yet overcoming the long-standing trade-off between capacity and cycling stability remains a central challenge in multicomponent cathode design. Trial-and-error discovery is slow in this…&lt;/p&gt;&lt;p&gt;Source: &lt;a href=&quot;https://arxiv.org/abs/2612.12839&quot;&gt;arXiv&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Universal crystal structure determination from powder diffraction via deep learning and a closed-loop agentic framework</title>
+      <link>https://betulcnl.github.io/chembridge-essay-analysis/#/item/vex45p4z04my</link>
+      <guid isPermaLink="false">chembridge:vex45p4z04my</guid>
+      <pubDate>Mon, 07 Dec 2026 12:00:00 GMT</pubDate>
+      <category>Crystalline &amp; Solid-State Materials</category>
+      <category>Analytical Chemistry &amp; Spectroscopy</category>
+      <category>LLMs &amp; Agents</category>
+      <category>Machine Learning (general)</category>
+      <category>Robotics &amp; Self-Driving Labs</category>
+      <description>&lt;p&gt;&lt;strong&gt;Suitability 72/100&lt;/strong&gt; · Solid state × LLM/Agent, Solid state × ML, Solid state × Robotics/SDL, Analytical × LLM/Agent&lt;/p&gt;&lt;p&gt;Determining three-dimensional crystal structures from powder X-ray diffraction (PXRD) is a longstanding inverse problem in chemistry and materials science, because one-dimensional projection erases reflection phases and overlaps diffraction peaks. Existing machine-learning solvers remain chemically …&lt;/p&gt;&lt;p&gt;Source: &lt;a href=&quot;https://arxiv.org/abs/2612.11138&quot;&gt;arXiv&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Semantic Decision Models Fused with Crystal Graphs for Materials Property Prediction</title>
+      <link>https://betulcnl.github.io/chembridge-essay-analysis/#/item/vfychlulqd0z</link>
+      <guid isPermaLink="false">chembridge:vfychlulqd0z</guid>
+      <pubDate>Mon, 07 Dec 2026 12:00:00 GMT</pubDate>
+      <category>Crystalline &amp; Solid-State Materials</category>
+      <category>Graph Neural Networks</category>
+      <category>LLMs &amp; Agents</category>
+      <category>Transformers &amp; Foundation Models</category>
+      <description>&lt;p&gt;&lt;strong&gt;Suitability 72/100&lt;/strong&gt; · Solid state × GNN, Solid state × LLM/Agent, Solid state × Transformer&lt;/p&gt;&lt;p&gt;Accelerating materials discovery requires fast classifiers that combine broad chemical intuition with 3D structural awareness and trustworthy uncertainty estimates. Multimodal and generative large language models (LLMs) bring transferable chemical knowledge, yet they are costly to train, slow to dec…&lt;/p&gt;&lt;p&gt;Source: &lt;a href=&quot;https://arxiv.org/abs/2612.11173&quot;&gt;arXiv&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>SEE: Size-Extrapolative Efficient Geometric Model for Structure Prediction of Amorphous Materials</title>
+      <link>https://betulcnl.github.io/chembridge-essay-analysis/#/item/ypsuohag4or9</link>
+      <guid isPermaLink="false">chembridge:ypsuohag4or9</guid>
+      <pubDate>Fri, 04 Dec 2026 12:00:00 GMT</pubDate>
+      <category>Crystalline &amp; Solid-State Materials</category>
+      <category>Graph Neural Networks</category>
+      <category>Generative Models &amp; Inverse Design</category>
+      <description>&lt;p&gt;&lt;strong&gt;Suitability 71/100&lt;/strong&gt; · Solid state × GNN, Solid state × Generative&lt;/p&gt;&lt;p&gt;Generative models have transformed crystalline structure prediction by exploiting periodicity, which enables compact representations through repeating unit cells. In contrast, amorphous materials lack such periodicity and must be represented by explicit large-scale atomic realizations, making size e…&lt;/p&gt;&lt;p&gt;Source: &lt;a href=&quot;https://arxiv.org/abs/2612.06801&quot;&gt;arXiv&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>HyFF: Atomic Foundation Models on the Speed-Accuracy Frontier</title>
+      <link>https://betulcnl.github.io/chembridge-essay-analysis/#/item/1crhv50qufhz2</link>
+      <guid isPermaLink="false">chembridge:1crhv50qufhz2</guid>
+      <pubDate>Fri, 04 Dec 2026 12:00:00 GMT</pubDate>
+      <category>Crystalline &amp; Solid-State Materials</category>
+      <category>Biochemistry &amp; Proteins</category>
+      <category>Computational &amp; Quantum Chemistry</category>
+      <category>Transformers &amp; Foundation Models</category>
+      <category>Bayesian Optimization</category>
+      <category>Simulation &amp; ML Potentials</category>
+      <description>&lt;p&gt;&lt;strong&gt;Suitability 71/100&lt;/strong&gt; · Solid state × Transformer, Solid state × Bayes. opt., Biochem. × Transformer, Solid state × Simulation&lt;/p&gt;&lt;p&gt;HyFF is a family of atomic foundation models for molecular and materials simulations, developed and trained using the Hyra 2.0 research agent. HyFF V1.5 adds sub-millisecond Flash models and 24.4-million-parameter Pro models for molecules and inorganic materials. Flash uses Cartesian equivariant blo…&lt;/p&gt;&lt;p&gt;Source: &lt;a href=&quot;https://arxiv.org/abs/2612.07616&quot;&gt;arXiv&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Machine-learning-guided carbon quantum dots for next-generation sunscreens: from structure-property engineering to safe and sustainable photoprotection</title>
+      <link>https://betulcnl.github.io/chembridge-essay-analysis/#/item/10n04nlwtiqpx</link>
+      <guid isPermaLink="false">chembridge:10n04nlwtiqpx</guid>
+      <pubDate>Tue, 08 Dec 2026 12:00:00 GMT</pubDate>
+      <category>Crystalline &amp; Solid-State Materials</category>
+      <category>Nanomaterials</category>
+      <category>Green &amp; Sustainable Chemistry</category>
+      <category>Machine Learning (general)</category>
+      <category>Generative Models &amp; Inverse Design</category>
+      <category>Bayesian Optimization</category>
+      <description>&lt;p&gt;&lt;strong&gt;Suitability 69/100&lt;/strong&gt; · Solid state × ML, Solid state × Generative, Solid state × Bayes. opt., Nano × ML&lt;/p&gt;&lt;p&gt;Photoprotection is entering a period of rapid technological change. Conventional organic and inorganic ultraviolet (UV) filters, though clinically effective, are limited by photodegradation, skin irritation, white-cast formation, incomplete broad-spectrum coverage, and growing evidence of aquatic an…&lt;/p&gt;&lt;p&gt;Source: &lt;a href=&quot;https://doi.org/10.1039/d6ra09841j&quot;&gt;RSC advances&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Large-Scale Screening of Perovskite Compositional Space through Generative Adversarial Networks and Machine Learning Property Prediction</title>
+      <link>https://betulcnl.github.io/chembridge-essay-analysis/#/item/2iabrgujm2qt6</link>
+      <guid isPermaLink="false">chembridge:2iabrgujm2qt6</guid>
+      <pubDate>Tue, 08 Dec 2026 12:00:00 GMT</pubDate>
+      <category>Crystalline &amp; Solid-State Materials</category>
+      <category>Computational &amp; Quantum Chemistry</category>
+      <category>Generative Models &amp; Inverse Design</category>
+      <category>Machine Learning (general)</category>
+      <description>&lt;p&gt;&lt;strong&gt;Suitability 69/100&lt;/strong&gt; · Solid state × Generative, Solid state × ML, Computational × Generative, Computational × ML&lt;/p&gt;&lt;p&gt;The vast chemical space of perovskite materials remains a major challenge for systematic exploration, despite recent advances in computational materials discovery. Here, we introduce a generative machine-learning framework that expands the accessible perovskite database by generating 490,000 hypothe…&lt;/p&gt;&lt;p&gt;Source: &lt;a href=&quot;https://arxiv.org/abs/2612.12548&quot;&gt;arXiv&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Shoal: Hundreds of docked ligands per second on a single GPU</title>
+      <link>https://betulcnl.github.io/chembridge-essay-analysis/#/item/1hsfcjb4147zi</link>
+      <guid isPermaLink="false">chembridge:1hsfcjb4147zi</guid>
+      <pubDate>Fri, 04 Dec 2026 12:00:00 GMT</pubDate>
+      <category>Biochemistry &amp; Proteins</category>
+      <category>Drug Discovery &amp; Medicinal Chemistry</category>
+      <category>HPC &amp; GPU Acceleration</category>
+      <description>&lt;p&gt;&lt;strong&gt;Suitability 68/100&lt;/strong&gt; · Biochem. × HPC, Drug disc. × HPC&lt;/p&gt;&lt;p&gt;Molecular docking predicts how small molecules bind to proteins and helps prioritize compounds for experimental testing. In ultralarge virtual screening, this calculation is repeated across billions of compounds, making computational time and cost major constraints. Acceleration with graphics proces…&lt;/p&gt;&lt;p&gt;Source: &lt;a href=&quot;https://arxiv.org/abs/2612.07960&quot;&gt;arXiv&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Learning from Heterogeneous Literature for Transferable Chiral Separation Prediction</title>
+      <link>https://betulcnl.github.io/chembridge-essay-analysis/#/item/2vzctamm4n6pl</link>
+      <guid isPermaLink="false">chembridge:2vzctamm4n6pl</guid>
+      <pubDate>Wed, 09 Dec 2026 12:00:00 GMT</pubDate>
+      <category>Analytical Chemistry &amp; Spectroscopy</category>
+      <category>Generative Models &amp; Inverse Design</category>
+      <category>Transformers &amp; Foundation Models</category>
+      <category>Machine Learning (general)</category>
+      <description>&lt;p&gt;&lt;strong&gt;Suitability 67/100&lt;/strong&gt; · Analytical × Generative, Analytical × Transformer, Analytical × ML&lt;/p&gt;&lt;p&gt;Developing chiral separation methods remains a labor-intensive process that relies heavily on the empirical screening of chromatographic conditions. Existing computational approaches address the forward problem of estimating retention behavior under predefined conditions, but they cannot recommend a…&lt;/p&gt;&lt;p&gt;Source: &lt;a href=&quot;https://doi.org/10.1021/acscentsci.6c01600&quot;&gt;ACS Central Science&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Finite-Temperature Potential Energy Surfaces for Universal Machine Learning Interatomic Potentials</title>
+      <link>https://betulcnl.github.io/chembridge-essay-analysis/#/item/1xzfy55qn82ak</link>
+      <guid isPermaLink="false">chembridge:1xzfy55qn82ak</guid>
+      <pubDate>Wed, 09 Dec 2026 12:00:00 GMT</pubDate>
+      <category>Computational &amp; Quantum Chemistry</category>
+      <category>Crystalline &amp; Solid-State Materials</category>
+      <category>Analytical Chemistry &amp; Spectroscopy</category>
+      <category>Simulation &amp; ML Potentials</category>
+      <category>Graph Neural Networks</category>
+      <category>Machine Learning (general)</category>
+      <description>&lt;p&gt;&lt;strong&gt;Suitability 66/100&lt;/strong&gt; · Computational × Simulation, Computational × GNN, Computational × ML, Solid state × Simulation&lt;/p&gt;&lt;p&gt;Universal machine learning interatomic potentials (uMLIPs) are trained on large databases of density functional theory (DFT) calculations, which are dominated by relaxed structures. uMLIPs trained on such data underestimate the forces on atoms away from equilibrium, an effect known as potential soft…&lt;/p&gt;&lt;p&gt;Source: &lt;a href=&quot;https://arxiv.org/abs/2612.14588&quot;&gt;arXiv&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>GCB-MCDRP: Graph contrastive bilinear interactive attention framework for multi-omics cancer drug response prediction</title>
+      <link>https://betulcnl.github.io/chembridge-essay-analysis/#/item/1l10ascgm18si</link>
+      <guid isPermaLink="false">chembridge:1l10ascgm18si</guid>
+      <pubDate>Wed, 09 Dec 2026 12:00:00 GMT</pubDate>
+      <category>Drug Discovery &amp; Medicinal Chemistry</category>
+      <category>Graph Neural Networks</category>
+      <category>Transformers &amp; Foundation Models</category>
+      <category>Machine Learning (general)</category>
+      <description>&lt;p&gt;&lt;strong&gt;Suitability 65/100&lt;/strong&gt; · Drug disc. × GNN, Drug disc. × Transformer, Drug disc. × ML&lt;/p&gt;&lt;p&gt;Accurate prediction of drug responses in cancer cell lines is important for identifying effective therapeutic compounds and improving drug screening in precision oncology. We propose GCB-MCDRP, a graph contrastive learning framework for cancer drug response prediction that integrates drug molecular …&lt;/p&gt;&lt;p&gt;Source: &lt;a href=&quot;https://doi.org/10.1371/journal.pcbi.1015009&quot;&gt;PLoS computational biology&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Machine learning-based prediction of small-molecule antiviral activity against vaccinia virus (orthopoxvirus)</title>
+      <link>https://betulcnl.github.io/chembridge-essay-analysis/#/item/2x9m1cvsdw6qr</link>
+      <guid isPermaLink="false">chembridge:2x9m1cvsdw6qr</guid>
+      <pubDate>Thu, 10 Dec 2026 12:00:00 GMT</pubDate>
+      <category>Drug Discovery &amp; Medicinal Chemistry</category>
+      <category>Machine Learning (general)</category>
+      <category>Transformers &amp; Foundation Models</category>
+      <category>Simulation &amp; ML Potentials</category>
+      <description>&lt;p&gt;&lt;strong&gt;Suitability 64/100&lt;/strong&gt; · Drug disc. × ML, Drug disc. × Transformer, Drug disc. × Simulation&lt;/p&gt;&lt;p&gt;This work evaluates the capabilities and limitations of machine learning (ML) methods for predicting the antiviral activity of small molecules against the Vaccinia virus (VACV), a surrogate model for smallpox and monkeypox drug discovery. A dataset of 2,375 compounds with experimental biological act…&lt;/p&gt;&lt;p&gt;Source: &lt;a href=&quot;https://doi.org/10.21203/rs.3.rs-11821810/v1&quot;&gt;Research Square&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Physics-Informed Multiobjective Bayesian Optimization for Discovering High-Entropy Alloy Catalysts for CO2-to-CO Reduction</title>
+      <link>https://betulcnl.github.io/chembridge-essay-analysis/#/item/1cv0ylzj2k5hp</link>
+      <guid isPermaLink="false">chembridge:1cv0ylzj2k5hp</guid>
+      <pubDate>Thu, 10 Dec 2026 12:00:00 GMT</pubDate>
+      <category>Catalysis</category>
+      <category>Computational &amp; Quantum Chemistry</category>
+      <category>Bayesian Optimization</category>
+      <category>Digital Twins &amp; Process Modelling</category>
+      <category>Graph Neural Networks</category>
+      <description>&lt;p&gt;&lt;strong&gt;Suitability 63/100&lt;/strong&gt; · Catalysis × Bayes. opt., Catalysis × Digital twin, Catalysis × GNN, Computational × Bayes. opt.&lt;/p&gt;&lt;p&gt;The discovery of novel catalysts is critical for reducing carbon emissions and facilitating the transition to renewable energy. High-entropy alloys (HEAs) have emerged as promising catalysts for CO2 electroreduction due to their compositional flexibility, tunable surface structures, and potential to…&lt;/p&gt;&lt;p&gt;Source: &lt;a href=&quot;https://doi.org/10.1021/acs.jctc.6c01102&quot;&gt;Journal of Chemical Theory and Computation&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>ReForge: LLM-Guided Redesign of High-Strength Steels for Lower Raw-Material Cost</title>
+      <link>https://betulcnl.github.io/chembridge-essay-analysis/#/item/1yogcrzqtv8bw</link>
+      <guid isPermaLink="false">chembridge:1yogcrzqtv8bw</guid>
+      <pubDate>Wed, 09 Dec 2026 12:00:00 GMT</pubDate>
+      <category>Crystalline &amp; Solid-State Materials</category>
+      <category>LLMs &amp; Agents</category>
+      <category>Generative Models &amp; Inverse Design</category>
+      <category>Transformers &amp; Foundation Models</category>
+      <description>&lt;p&gt;&lt;strong&gt;Suitability 63/100&lt;/strong&gt; · Solid state × LLM/Agent, Solid state × Generative, Solid state × Transformer&lt;/p&gt;&lt;p&gt;Ultra-high-strength steels are essential for defense and aerospace applications, but their high material costs limit broader use. Redesigning existing alloys for lower cost while retaining mechanical performance typically requires iterative experimentation and costly simulations. Machine learning ha…&lt;/p&gt;&lt;p&gt;Source: &lt;a href=&quot;https://arxiv.org/abs/2612.15802&quot;&gt;arXiv&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Downstream Transfer of Scaling in Molecular Language Models</title>
+      <link>https://betulcnl.github.io/chembridge-essay-analysis/#/item/38l3ek6x9mue1</link>
+      <guid isPermaLink="false">chembridge:38l3ek6x9mue1</guid>
+      <pubDate>Mon, 07 Dec 2026 12:00:00 GMT</pubDate>
+      <category>Drug Discovery &amp; Medicinal Chemistry</category>
+      <category>Transformers &amp; Foundation Models</category>
+      <category>LLMs &amp; Agents</category>
+      <description>&lt;p&gt;&lt;strong&gt;Suitability 63/100&lt;/strong&gt; · Drug disc. × Transformer, Drug disc. × LLM/Agent&lt;/p&gt;&lt;p&gt;Pretraining loss of chemical language models (CLMs) decreases predictably with parameter count, yet downstream transfer to realistic drug-design benchmarks remains poorly understood. Prior work (NovoMolGen) reported flat docking optimization from 32M to 1B parameters, suggesting early scaling limits…&lt;/p&gt;&lt;p&gt;Source: &lt;a href=&quot;https://arxiv.org/abs/2612.10613&quot;&gt;arXiv&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Transfer learning of superhard to flexible wide band gap inorganic materials</title>
+      <link>https://betulcnl.github.io/chembridge-essay-analysis/#/item/1hsp0kt5ik52k</link>
+      <guid isPermaLink="false">chembridge:1hsp0kt5ik52k</guid>
+      <pubDate>Fri, 04 Dec 2026 12:00:00 GMT</pubDate>
+      <category>Crystalline &amp; Solid-State Materials</category>
+      <category>Computational &amp; Quantum Chemistry</category>
+      <category>Transformers &amp; Foundation Models</category>
+      <category>Generative Models &amp; Inverse Design</category>
+      <category>Machine Learning (general)</category>
+      <description>&lt;p&gt;&lt;strong&gt;Suitability 63/100&lt;/strong&gt; · Solid state × Transformer, Solid state × Generative, Solid state × ML, Computational × Transformer&lt;/p&gt;&lt;p&gt;Wide band gap (WBG) and emerging ultra-wide band gap (UWBG) semiconductors are transforming modern power electronics by surpassing the silicon limit. Potential candidate search is time-consuming and computationally demanding. The matminer library, a reliable source for data mining and feature engine…&lt;/p&gt;&lt;p&gt;Source: &lt;a href=&quot;https://arxiv.org/abs/2612.07979&quot;&gt;arXiv&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Physics-Informed Pre-Trained Graph Learning for Quantum-Mechanical Interaction-Energy Prioritization in Ligand Screening</title>
+      <link>https://betulcnl.github.io/chembridge-essay-analysis/#/item/1xiw8s0df06oi</link>
+      <guid isPermaLink="false">chembridge:1xiw8s0df06oi</guid>
+      <pubDate>Fri, 11 Dec 2026 12:00:00 GMT</pubDate>
+      <category>Biochemistry &amp; Proteins</category>
+      <category>Computational &amp; Quantum Chemistry</category>
+      <category>Transformers &amp; Foundation Models</category>
+      <category>Digital Twins &amp; Process Modelling</category>
+      <category>Graph Neural Networks</category>
+      <description>&lt;p&gt;&lt;strong&gt;Suitability 62/100&lt;/strong&gt; · Biochem. × Transformer, Biochem. × Digital twin, Biochem. × GNN, Computational × Transformer&lt;/p&gt;&lt;p&gt;We introduce a scalable workflow that couples molecular dynamics (MD) ensembles with a physics-informed, pretrained graph neural network (GNN) to approximate quantum-mechanical (QM)-level electronic interaction energies (Eint) for ligand prioritization. MD frames of protein–ligand complexes are conv…&lt;/p&gt;&lt;p&gt;Source: &lt;a href=&quot;https://doi.org/10.1021/acs.jcim.6c04163&quot;&gt;Journal of Chemical Information and Modeling&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Making Generative Protein Language Models Faster and Less Repetitive with Post-Training</title>
+      <link>https://betulcnl.github.io/chembridge-essay-analysis/#/item/18m5nze22x0lh</link>
+      <guid isPermaLink="false">chembridge:18m5nze22x0lh</guid>
+      <pubDate>Fri, 04 Dec 2026 12:00:00 GMT</pubDate>
+      <category>Biochemistry &amp; Proteins</category>
+      <category>Transformers &amp; Foundation Models</category>
+      <category>Generative Models &amp; Inverse Design</category>
+      <category>Reinforcement Learning</category>
+      <description>&lt;p&gt;&lt;strong&gt;Suitability 62/100&lt;/strong&gt; · Biochem. × Transformer, Biochem. × Generative, Biochem. × RL&lt;/p&gt;&lt;p&gt;Generative protein language models such as DPLM can exhibit degenerate collapse during generation, producing full sequences of repeats. Inspired by lessons from natural language, we show that post-training with self-correction and RL techniques yields a model that can generate quality, foldable prot…&lt;/p&gt;&lt;p&gt;Source: &lt;a href=&quot;https://arxiv.org/abs/2612.06694&quot;&gt;arXiv&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>High-Throughput Elastic and Thermodynamic Property Prediction for Binary Alloys via Machine-Learned Moment Tensor Potentials Trained on the AFLOW Database</title>
+      <link>https://betulcnl.github.io/chembridge-essay-analysis/#/item/18p9wgnmkuihy</link>
+      <guid isPermaLink="false">chembridge:18p9wgnmkuihy</guid>
+      <pubDate>Fri, 04 Dec 2026 12:00:00 GMT</pubDate>
+      <category>Crystalline &amp; Solid-State Materials</category>
+      <category>Computational &amp; Quantum Chemistry</category>
+      <category>Machine Learning (general)</category>
+      <category>Active Learning &amp; Uncertainty</category>
+      <category>Simulation &amp; ML Potentials</category>
+      <description>&lt;p&gt;&lt;strong&gt;Suitability 62/100&lt;/strong&gt; · Solid state × ML, Solid state × Active learn., Solid state × Simulation, Computational × ML&lt;/p&gt;&lt;p&gt;Machine learned interatomic potentials (MLIAPs) enable atomistic simulations at a fraction of the computational cost of DFT, but developing system-specific potentials has typically required curating dedicated training data. Here, we present a high-throughput workflow that trains MTPs directly from e…&lt;/p&gt;&lt;p&gt;Source: &lt;a href=&quot;https://arxiv.org/abs/2612.06655&quot;&gt;arXiv&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>From 36,383 Structures to a Short List: How We Predict the Spin-Orbit Spillage with OGCNN</title>
+      <link>https://betulcnl.github.io/chembridge-essay-analysis/#/item/cdr38lhl14so</link>
+      <guid isPermaLink="false">chembridge:cdr38lhl14so</guid>
+      <pubDate>Fri, 04 Dec 2026 12:00:00 GMT</pubDate>
+      <category>Crystalline &amp; Solid-State Materials</category>
+      <category>Computational &amp; Quantum Chemistry</category>
+      <category>Graph Neural Networks</category>
+      <category>Imaging &amp; Spectral Analysis</category>
+      <category>Machine Learning (general)</category>
+      <description>&lt;p&gt;&lt;strong&gt;Suitability 62/100&lt;/strong&gt; · Solid state × GNN, Solid state × Vision/Spectra, Solid state × ML, Computational × GNN&lt;/p&gt;&lt;p&gt;Computing the spin-orbit spillage of one material with DFT takes two self-consistent calculations and a post-processing step; on a laptop this was about 20 minutes for BaMg2Bi2. That is fine for one material and impossible for tens of thousands. This note explains how we trained the Orbital Graph Co…&lt;/p&gt;&lt;p&gt;Source: &lt;a href=&quot;https://arxiv.org/abs/2612.08242&quot;&gt;arXiv&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>An agentic CVD platform for human-AI collaborative investigation of 2D material growth</title>
+      <link>https://betulcnl.github.io/chembridge-essay-analysis/#/item/2x6asxmc7tspc</link>
+      <guid isPermaLink="false">chembridge:2x6asxmc7tspc</guid>
+      <pubDate>Tue, 08 Dec 2026 12:00:00 GMT</pubDate>
+      <category>Analytical Chemistry &amp; Spectroscopy</category>
+      <category>Nanomaterials</category>
+      <category>LLMs &amp; Agents</category>
+      <category>Machine Learning (general)</category>
+      <category>Transformers &amp; Foundation Models</category>
+      <description>&lt;p&gt;&lt;strong&gt;Suitability 61/100&lt;/strong&gt; · Analytical × LLM/Agent, Analytical × ML, Analytical × Transformer, Nano × LLM/Agent&lt;/p&gt;&lt;p&gt;Human-AI collaboration in materials synthesis requires advanced instrumentation that integrates expert-directed investigation, automated process control, in situ diagnostics, and adaptable analysis. Here, we develop an agentic chemical vapor deposition (CVD) platform combining a two-zone reactor, au…&lt;/p&gt;&lt;p&gt;Source: &lt;a href=&quot;https://arxiv.org/abs/2612.12292&quot;&gt;arXiv&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Conformal Crystal Graph Transformer with Robust Encoding of Periodic Invariance</title>
+      <link>https://betulcnl.github.io/chembridge-essay-analysis/#/item/3iihw69uxdp7x</link>
+      <guid isPermaLink="false">chembridge:3iihw69uxdp7x</guid>
+      <pubDate>Sun, 06 Dec 2026 12:00:00 GMT</pubDate>
+      <category>Crystalline &amp; Solid-State Materials</category>
+      <category>Graph Neural Networks</category>
+      <category>Transformers &amp; Foundation Models</category>
+      <category>Simulation &amp; ML Potentials</category>
+      <description>&lt;p&gt;&lt;strong&gt;Suitability 61/100&lt;/strong&gt; · Solid state × GNN, Solid state × Transformer, Solid state × Simulation&lt;/p&gt;&lt;p&gt;Machine learning techniques, especially in materials design, hold immense promise for predicting the properties of crystal materials and accelerating the discovery of novel crystals with desirable traits. However, crystals obey unique geometric symmetries that must be faithfully encoded in crystal r…&lt;/p&gt;&lt;p&gt;Source: &lt;a href=&quot;https://arxiv.org/abs/2612.10046&quot;&gt;arXiv&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>SiliCatrix: Closed-Loop Structure Discovery and Agent-Guided Doping Design</title>
+      <link>https://betulcnl.github.io/chembridge-essay-analysis/#/item/g338y8musw39</link>
+      <guid isPermaLink="false">chembridge:g338y8musw39</guid>
+      <pubDate>Fri, 04 Dec 2026 12:00:00 GMT</pubDate>
+      <category>Computational &amp; Quantum Chemistry</category>
+      <category>Crystalline &amp; Solid-State Materials</category>
+      <category>Generative Models &amp; Inverse Design</category>
+      <category>Transformers &amp; Foundation Models</category>
+      <category>Robotics &amp; Self-Driving Labs</category>
+      <description>&lt;p&gt;&lt;strong&gt;Suitability 61/100&lt;/strong&gt; · Computational × Generative, Computational × Transformer, Computational × Robotics/SDL, Solid state × Generative&lt;/p&gt;&lt;p&gt;Generative models expand the structural space accessible to materials discovery, while exploration of unfamiliar configurations requires energy evaluation models to improve as new data become available. Here we present SiliCatrix, a closed-loop computational framework integrating conditional crystal…&lt;/p&gt;&lt;p&gt;Source: &lt;a href=&quot;https://arxiv.org/abs/2612.07165&quot;&gt;arXiv&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>GPTFF-metal: A machine learning interatomic potential for metals and alloys validated across multiple properties</title>
+      <link>https://betulcnl.github.io/chembridge-essay-analysis/#/item/ciy5se72nvmw</link>
+      <guid isPermaLink="false">chembridge:ciy5se72nvmw</guid>
+      <pubDate>Tue, 08 Dec 2026 12:00:00 GMT</pubDate>
+      <category>Crystalline &amp; Solid-State Materials</category>
+      <category>Computational &amp; Quantum Chemistry</category>
+      <category>Simulation &amp; ML Potentials</category>
+      <category>Machine Learning (general)</category>
+      <description>&lt;p&gt;&lt;strong&gt;Suitability 59/100&lt;/strong&gt; · Solid state × Simulation, Solid state × ML, Computational × Simulation, Computational × ML&lt;/p&gt;&lt;p&gt;Building on the original GPTFF, we updated its architecture to develop GPTFF-metal, a metal-specific machine learning interatomic potential trained on over 24 million metal and alloy structures from Open Materials 2024 (OMat24). With approximately 1.22 million trainable parameters, it jointly predic…&lt;/p&gt;&lt;p&gt;Source: &lt;a href=&quot;https://arxiv.org/abs/2612.12825&quot;&gt;arXiv&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Scalable Prediction of Complex Surface Reconstructions under Reaction Conditions via Variable-Lattice Harmony-Search-Based Global Optimization</title>
+      <link>https://betulcnl.github.io/chembridge-essay-analysis/#/item/2ebqaz2rzyysv</link>
+      <guid isPermaLink="false">chembridge:2ebqaz2rzyysv</guid>
+      <pubDate>Fri, 04 Dec 2026 12:00:00 GMT</pubDate>
+      <category>Crystalline &amp; Solid-State Materials</category>
+      <category>Computational &amp; Quantum Chemistry</category>
+      <category>Synthesis &amp; Reactions</category>
+      <category>Transformers &amp; Foundation Models</category>
+      <category>Simulation &amp; ML Potentials</category>
+      <category>Machine Learning (general)</category>
+      <description>&lt;p&gt;&lt;strong&gt;Suitability 59/100&lt;/strong&gt; · Solid state × Transformer, Solid state × Simulation, Solid state × ML, Computational × Transformer&lt;/p&gt;&lt;p&gt;Determining operando surface structures by global optimization with machine learning interatomic potentials (MLIPs) remains challenging because of vast search spaces and inaccuracies in predicted potential energy surfaces (PES). Here, we develop variable-lattice Harmony-search-based Atomic Structura…&lt;/p&gt;&lt;p&gt;Source: &lt;a href=&quot;https://doi.org/10.1021/acs.jctc.6c01917&quot;&gt;Journal of Chemical Theory and Computation&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Frozen foundation interatomic potentials enable fast and data-efficient electron density prediction</title>
+      <link>https://betulcnl.github.io/chembridge-essay-analysis/#/item/38ng5h9l04f38</link>
+      <guid isPermaLink="false">chembridge:38ng5h9l04f38</guid>
+      <pubDate>Mon, 07 Dec 2026 12:00:00 GMT</pubDate>
+      <category>Crystalline &amp; Solid-State Materials</category>
+      <category>Computational &amp; Quantum Chemistry</category>
+      <category>Simulation &amp; ML Potentials</category>
+      <category>Graph Neural Networks</category>
+      <category>Transformers &amp; Foundation Models</category>
+      <description>&lt;p&gt;&lt;strong&gt;Suitability 58/100&lt;/strong&gt; · Solid state × Simulation, Solid state × GNN, Computational × Simulation, Solid state × Transformer&lt;/p&gt;&lt;p&gt;According to the Hohenberg-Kohn theorem, the ground-state electron density determines all ground-state properties of materials. Computing this density with Kohn-Sham density functional theory (DFT) scales cubically with system size. Existing machine-learning models trained from scratch on Materials …&lt;/p&gt;&lt;p&gt;Source: &lt;a href=&quot;https://arxiv.org/abs/2612.10687&quot;&gt;arXiv&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>InvDesTool: A Toolkit for Inverse Design of Inorganic Crystals</title>
+      <link>https://betulcnl.github.io/chembridge-essay-analysis/#/item/131g6o7ukvxjm</link>
+      <guid isPermaLink="false">chembridge:131g6o7ukvxjm</guid>
+      <pubDate>Fri, 04 Dec 2026 12:00:00 GMT</pubDate>
+      <category>Crystalline &amp; Solid-State Materials</category>
+      <category>Generative Models &amp; Inverse Design</category>
+      <category>Transformers &amp; Foundation Models</category>
+      <description>&lt;p&gt;&lt;strong&gt;Suitability 58/100&lt;/strong&gt; · Solid state × Generative, Solid state × Transformer&lt;/p&gt;&lt;p&gt;Pretrained crystal generators provide several routes to inorganic structure design, but differences in their inputs, dependencies, and output formats complicate studies that use more than one model. We present InvDesTool, an open-source Python toolkit for composition-based crystal structure predicti…&lt;/p&gt;&lt;p&gt;Source: &lt;a href=&quot;https://arxiv.org/abs/2612.07421&quot;&gt;arXiv&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Pretraining-Free Molecular Generation with AdaptValSMILES Enables the Discovery of High-Conductivity Ionic Liquids</title>
+      <link>https://betulcnl.github.io/chembridge-essay-analysis/#/item/395egmkoxim99</link>
+      <guid isPermaLink="false">chembridge:395egmkoxim99</guid>
+      <pubDate>Wed, 09 Dec 2026 12:00:00 GMT</pubDate>
+      <category>Batteries &amp; Energy Materials</category>
+      <category>Generative Models &amp; Inverse Design</category>
+      <category>Transformers &amp; Foundation Models</category>
+      <category>Machine Learning (general)</category>
+      <description>&lt;p&gt;&lt;strong&gt;Suitability 57/100&lt;/strong&gt; · Energy × Generative, Energy × Transformer, Energy × ML&lt;/p&gt;&lt;p&gt;The accelerated discovery of high-conductivity ionic liquids (ILs) is pivotal for the development of advanced energy storage systems, yet exploring the vast chemical space remains a great challenge. In this work, we propose a novel data-driven molecular design framework that integrates a pretraining…&lt;/p&gt;&lt;p&gt;Source: &lt;a href=&quot;https://doi.org/10.1021/acs.jcim.6c02627&quot;&gt;Journal of Chemical Information and Modeling&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>RiboLoop: A parameter-efficient and interpretable RNA foundation Model</title>
+      <link>https://betulcnl.github.io/chembridge-essay-analysis/#/item/2napws4ttvmni</link>
+      <guid isPermaLink="false">chembridge:2napws4ttvmni</guid>
+      <pubDate>Tue, 08 Dec 2026 12:00:00 GMT</pubDate>
+      <category>Biochemistry &amp; Proteins</category>
+      <category>Drug Discovery &amp; Medicinal Chemistry</category>
+      <category>Transformers &amp; Foundation Models</category>
+      <category>Generative Models &amp; Inverse Design</category>
+      <description>&lt;p&gt;&lt;strong&gt;Suitability 57/100&lt;/strong&gt; · Biochem. × Transformer, Biochem. × Generative, Drug disc. × Transformer, Drug disc. × Generative&lt;/p&gt;&lt;p&gt;RNA language models learn from unlabeled sequences to predict RNA structure, interactions, and function. However, how these different types of biological information emerge during computation remains unclear. Here, we introduce RiboLoop, a family of RNA foundation models that repeatedly apply shared…&lt;/p&gt;&lt;p&gt;Source: &lt;a href=&quot;https://arxiv.org/abs/2612.12434&quot;&gt;arXiv&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>GNN-GVAE pipeline for DNA-gyrase inhibitor antibiotic discovery: a case study on ChEMBL data</title>
+      <link>https://betulcnl.github.io/chembridge-essay-analysis/#/item/2x8nl0sbotjg4</link>
+      <guid isPermaLink="false">chembridge:2x8nl0sbotjg4</guid>
+      <pubDate>Mon, 07 Dec 2026 12:00:00 GMT</pubDate>
+      <category>Drug Discovery &amp; Medicinal Chemistry</category>
+      <category>Biochemistry &amp; Proteins</category>
+      <category>Graph Neural Networks</category>
+      <category>Generative Models &amp; Inverse Design</category>
+      <category>Machine Learning (general)</category>
+      <description>&lt;p&gt;&lt;strong&gt;Suitability 57/100&lt;/strong&gt; · Drug disc. × GNN, Drug disc. × Generative, Biochem. × GNN, Drug disc. × ML&lt;/p&gt;&lt;p&gt;A DNA gyrase inhibitor antibiotic is a type of antibacterial drug that kills bacteria by blocking the DNA gyrase enzyme, which bacteria need to copy and repair their DNA. Discovering new drugs in this class is critically important because they offer a potent way to combat resistant bacterial infecti…&lt;/p&gt;&lt;p&gt;Source: &lt;a href=&quot;https://arxiv.org/abs/2612.12201&quot;&gt;arXiv&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Crystallographic disorder as a learning resource for molecular crystals</title>
+      <link>https://betulcnl.github.io/chembridge-essay-analysis/#/item/2yvju4wtwmsh2</link>
+      <guid isPermaLink="false">chembridge:2yvju4wtwmsh2</guid>
+      <pubDate>Mon, 07 Dec 2026 12:00:00 GMT</pubDate>
+      <category>Crystalline &amp; Solid-State Materials</category>
+      <category>Transformers &amp; Foundation Models</category>
+      <category>Machine Learning (general)</category>
+      <description>&lt;p&gt;&lt;strong&gt;Suitability 57/100&lt;/strong&gt; · Solid state × Transformer, Solid state × ML&lt;/p&gt;&lt;p&gt;Crystallographic disorder is a common feature in crystalline materials. Of the 1,413,222 entries in CSD version 2025.3, 394,800 (27.9%) are reported to exhibit disorder. However, disordered structures are often excluded from structure-based machine-learning datasets because many standard representat…&lt;/p&gt;&lt;p&gt;Source: &lt;a href=&quot;https://arxiv.org/abs/2612.10403&quot;&gt;arXiv&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Surface graph convolutional neural networks for surface energy prediction and equilibrium morphology of inorganic crystals</title>
+      <link>https://betulcnl.github.io/chembridge-essay-analysis/#/item/3l37ghttjjw0e</link>
+      <guid isPermaLink="false">chembridge:3l37ghttjjw0e</guid>
+      <pubDate>Mon, 07 Dec 2026 12:00:00 GMT</pubDate>
+      <category>Catalysis</category>
+      <category>Crystalline &amp; Solid-State Materials</category>
+      <category>Computational &amp; Quantum Chemistry</category>
+      <category>Graph Neural Networks</category>
+      <category>Imaging &amp; Spectral Analysis</category>
+      <category>Machine Learning (general)</category>
+      <description>&lt;p&gt;&lt;strong&gt;Suitability 57/100&lt;/strong&gt; · Catalysis × GNN, Catalysis × Vision/Spectra, Solid state × GNN, Catalysis × ML&lt;/p&gt;&lt;p&gt;Crystal surfaces govern heterogeneous catalysis, corrosion resistance, crystal growth, and the equilibrium morphology of functional materials, yet the underlying surface energy is costly to obtain. Machine-learning surrogate models offer a promising route, but their graph representations are designe…&lt;/p&gt;&lt;p&gt;Source: &lt;a href=&quot;https://arxiv.org/abs/2612.11853&quot;&gt;arXiv&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Steering Flexible-Size Molecular Generation via RL on Trans-Dimensional Flows</title>
+      <link>https://betulcnl.github.io/chembridge-essay-analysis/#/item/17tpu9h880liq</link>
+      <guid isPermaLink="false">chembridge:17tpu9h880liq</guid>
+      <pubDate>Fri, 04 Dec 2026 12:00:00 GMT</pubDate>
+      <category>Drug Discovery &amp; Medicinal Chemistry</category>
+      <category>Generative Models &amp; Inverse Design</category>
+      <category>Reinforcement Learning</category>
+      <category>Transformers &amp; Foundation Models</category>
+      <description>&lt;p&gt;&lt;strong&gt;Suitability 57/100&lt;/strong&gt; · Drug disc. × Generative, Drug disc. × RL, Drug disc. × Transformer&lt;/p&gt;&lt;p&gt;Flexible-size generative models for structure-based molecular design allow size to adapt to the target objective, opening opportunities to out-of-distribution scientific discovery. However, steering such trans-dimensional processes with reinforcement learning (RL) requires accounting for actions tha…&lt;/p&gt;&lt;p&gt;Source: &lt;a href=&quot;https://arxiv.org/abs/2612.07744&quot;&gt;arXiv&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Electron Density as an Inductive Bias for Molecular Representation Learning</title>
+      <link>https://betulcnl.github.io/chembridge-essay-analysis/#/item/17urhek2igygt</link>
+      <guid isPermaLink="false">chembridge:17urhek2igygt</guid>
+      <pubDate>Fri, 04 Dec 2026 12:00:00 GMT</pubDate>
+      <category>Computational &amp; Quantum Chemistry</category>
+      <category>Drug Discovery &amp; Medicinal Chemistry</category>
+      <category>Biochemistry &amp; Proteins</category>
+      <category>Transformers &amp; Foundation Models</category>
+      <category>Graph Neural Networks</category>
+      <category>Imaging &amp; Spectral Analysis</category>
+      <description>&lt;p&gt;&lt;strong&gt;Suitability 57/100&lt;/strong&gt; · Computational × Transformer, Computational × GNN, Drug disc. × Transformer, Computational × Vision/Spectra&lt;/p&gt;&lt;p&gt;The choice of molecular representation introduces an inductive bias that can influence the ability of machine learning methods to predict molecular properties. Since the ground-state electron density is determined by the nuclei for a given electronic state, its explicit representation does not in pr…&lt;/p&gt;&lt;p&gt;Source: &lt;a href=&quot;https://arxiv.org/abs/2612.07781&quot;&gt;arXiv&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>PGPpred: A hybrid deep learning framework to aid the prediction of plant growth-promoting and biocontrol potentials of rhizobacteria</title>
+      <link>https://betulcnl.github.io/chembridge-essay-analysis/#/item/1cj9nra062ufx</link>
+      <guid isPermaLink="false">chembridge:1cj9nra062ufx</guid>
+      <pubDate>Fri, 04 Dec 2026 12:00:00 GMT</pubDate>
+      <category>Biochemistry &amp; Proteins</category>
+      <category>Machine Learning (general)</category>
+      <category>Imaging &amp; Spectral Analysis</category>
+      <description>&lt;p&gt;&lt;strong&gt;Suitability 56/100&lt;/strong&gt; · Biochem. × ML, Biochem. × Vision/Spectra&lt;/p&gt;&lt;p&gt;Plant growth-promoting rhizobacteria (PGPR) offer eco-friendly alternatives to chemical fertilizers and pesticides. However, traditional identification and characterization methods are time-consuming and labor-intensive, restricting their widespread application. Therefore, our study aimed to introdu…&lt;/p&gt;&lt;p&gt;Source: &lt;a href=&quot;https://doi.org/10.1371/journal.pone.0364079&quot;&gt;PloS one&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>TargetTrace: An Interpretable Deep Learning Framework for Residue-Level Drug–Target Interaction and Potency Profiling</title>
+      <link>https://betulcnl.github.io/chembridge-essay-analysis/#/item/11kfmxubyzzxr</link>
+      <guid isPermaLink="false">chembridge:11kfmxubyzzxr</guid>
+      <pubDate>Wed, 09 Dec 2026 12:00:00 GMT</pubDate>
+      <category>Drug Discovery &amp; Medicinal Chemistry</category>
+      <category>Biochemistry &amp; Proteins</category>
+      <category>Crystalline &amp; Solid-State Materials</category>
+      <category>Machine Learning (general)</category>
+      <category>Transformers &amp; Foundation Models</category>
+      <description>&lt;p&gt;&lt;strong&gt;Suitability 55/100&lt;/strong&gt; · Drug disc. × ML, Drug disc. × Transformer, Biochem. × ML, Biochem. × Transformer&lt;/p&gt;&lt;p&gt;The accurate prediction of drug-target interactions (DTIs) is a key challenge in computational drug discovery which plays a central role in the identification of mutation-specific inhibitors and the systematic repurposing of existing therapeutic agents. For example, despite the importance of protein…&lt;/p&gt;&lt;p&gt;Source: &lt;a href=&quot;https://doi.org/10.1021/acs.jcim.6c03271&quot;&gt;Journal of Chemical Information and Modeling&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Bayesian Active Crystal Hopping: Machine-Learned Potentials and Surrogate-Guided Sampling for Crystal Structure Prediction of π -Extended Organic Molecules</title>
+      <link>https://betulcnl.github.io/chembridge-essay-analysis/#/item/12wl7hwk1kw87</link>
+      <guid isPermaLink="false">chembridge:12wl7hwk1kw87</guid>
+      <pubDate>Wed, 09 Dec 2026 12:00:00 GMT</pubDate>
+      <category>Crystalline &amp; Solid-State Materials</category>
+      <category>Computational &amp; Quantum Chemistry</category>
+      <category>Simulation &amp; ML Potentials</category>
+      <category>Machine Learning (general)</category>
+      <category>Bayesian Optimization</category>
+      <description>&lt;p&gt;&lt;strong&gt;Suitability 55/100&lt;/strong&gt; · Solid state × Simulation, Solid state × ML, Solid state × Bayes. opt., Computational × Simulation&lt;/p&gt;&lt;p&gt;Crystal structure prediction (CSP) of molecular organic solids is a demanding global-optimization problem: the lattice energy is the sum of many weak noncovalent interactions, and their balance leaves numerous candidate packings nearly isoenergetic. In the π-extended aromatic molecules studied here,…&lt;/p&gt;&lt;p&gt;Source: &lt;a href=&quot;https://doi.org/10.1021/acs.jctc.6c01715&quot;&gt;Journal of Chemical Theory and Computation&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

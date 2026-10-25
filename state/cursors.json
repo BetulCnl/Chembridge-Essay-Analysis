@@ -1,0 +1,26 @@
+{
+  "arxiv": {
+    "lastSuccessTo": "2026-12-11",
+    "lastRunAt": "2026-12-11T21:08:32.126Z"
+  },
+  "chemrxiv": {
+    "lastSuccessTo": "2026-12-11",
+    "lastRunAt": "2026-12-11T21:08:32.126Z"
+  },
+  "biorxiv": {
+    "lastSuccessTo": "2026-12-11",
+    "lastRunAt": "2026-12-11T21:08:32.126Z"
+  },
+  "europepmc": {
+    "lastSuccessTo": "2026-12-11",
+    "lastRunAt": "2026-12-11T21:08:32.126Z"
+  },
+  "crossref-journals": {
+    "lastSuccessTo": "2026-12-11",
+    "lastRunAt": "2026-12-11T21:08:32.126Z"
+  },
+  "rss": {
+    "lastSuccessTo": "2026-12-11",
+    "lastRunAt": "2026-12-11T21:08:32.126Z"
+  }
+}
